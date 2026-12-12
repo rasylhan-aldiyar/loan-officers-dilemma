@@ -1,0 +1,9 @@
+# Minimal runtime for the scoring API (Docker image and CI tests). Pinned = reproducible.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+fastapi==0.167.0
+pydantic==2.13.5
+uvicorn==0.54.0

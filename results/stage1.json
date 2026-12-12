@@ -1,0 +1,690 @@
+{
+  "n": 1000,
+  "encoded_dims": 57,
+  "pca_dims_80": 17,
+  "data_quality": {
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "duplicate_rows_ignoring_target": 0,
+    "numeric_summary": {
+      "duration": {
+        "count": 1000.0,
+        "mean": 20.9,
+        "std": 12.06,
+        "min": 4.0,
+        "25%": 12.0,
+        "50%": 18.0,
+        "75%": 24.0,
+        "max": 72.0
+      },
+      "amount": {
+        "count": 1000.0,
+        "mean": 3271.26,
+        "std": 2822.74,
+        "min": 250.0,
+        "25%": 1365.5,
+        "50%": 2319.5,
+        "75%": 3972.25,
+        "max": 18424.0
+      },
+      "installment_rate": {
+        "count": 1000.0,
+        "mean": 2.97,
+        "std": 1.12,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 4.0
+      },
+      "present_residence": {
+        "count": 1000.0,
+        "mean": 2.84,
+        "std": 1.1,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 4.0
+      },
+      "age": {
+        "count": 1000.0,
+        "mean": 35.55,
+        "std": 11.38,
+        "min": 19.0,
+        "25%": 27.0,
+        "50%": 33.0,
+        "75%": 42.0,
+        "max": 75.0
+      },
+      "number_credits": {
+        "count": 1000.0,
+        "mean": 1.41,
+        "std": 0.58,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 4.0
+      },
+      "people_liable": {
+        "count": 1000.0,
+        "mean": 1.16,
+        "std": 0.36,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 2.0
+      }
+    }
+  },
+  "correlation": {
+    "spearman_with_target": {
+      "duration": -0.206,
+      "amount": -0.087,
+      "installment_rate": -0.074,
+      "present_residence": -0.003,
+      "age": 0.112,
+      "number_credits": 0.047,
+      "people_liable": 0.003
+    },
+    "cramers_v_with_target": {
+      "status": 0.352,
+      "credit_history": 0.248,
+      "savings": 0.19,
+      "purpose": 0.183,
+      "property": 0.154,
+      "employment_duration": 0.136,
+      "housing": 0.135,
+      "other_installment_plans": 0.113,
+      "age_group": 0.1,
+      "foreign_worker": 0.082,
+      "other_debtors": 0.082,
+      "sex": 0.075,
+      "job": 0.043,
+      "telephone": 0.036
+    },
+    "max_abs_numeric_pair": 0.6247090778062971
+  },
+  "eda": {
+    "bad_rate": 0.30000000000000004,
+    "bad_rate_by_sex": {
+      "female": 0.352,
+      "male": 0.277
+    },
+    "bad_rate_by_age_group": {
+      "adult": 0.281,
+      "young": 0.409
+    },
+    "n_by_sex": {
+      "male": 690,
+      "female": 310
+    }
+  },
+  "k_votes": {
+    "gmm": {
+      "silhouette": 2,
+      "calinski_harabasz": 5,
+      "davies_bouldin": 8,
+      "bic": 7
+    },
+    "kmeans": {
+      "silhouette": 2,
+      "calinski_harabasz": 2,
+      "davies_bouldin": 7
+    },
+    "ward": {
+      "silhouette": 2,
+      "calinski_harabasz": 2,
+      "davies_bouldin": 3
+    }
+  },
+  "k_table": {
+    "gmm_k2": {
+      "silhouette": [
+        0.0873,
+        0.0039
+      ],
+      "calinski_harabasz": [
+        83.9788,
+        0.8848
+      ],
+      "davies_bouldin": [
+        3.3692,
+        0.0081
+      ]
+    },
+    "gmm_k3": {
+      "silhouette": [
+        0.0633,
+        0.0379
+      ],
+      "calinski_harabasz": [
+        83.723,
+        17.5029
+      ],
+      "davies_bouldin": [
+        3.1319,
+        0.3947
+      ]
+    },
+    "gmm_k4": {
+      "silhouette": [
+        0.0473,
+        0.0095
+      ],
+      "calinski_harabasz": [
+        81.5585,
+        1.2297
+      ],
+      "davies_bouldin": [
+        2.6361,
+        0.0047
+      ]
+    },
+    "gmm_k5": {
+      "silhouette": [
+        0.0579,
+        0.0189
+      ],
+      "calinski_harabasz": [
+        86.7804,
+        10.2166
+      ],
+      "davies_bouldin": [
+        2.4479,
+        0.2172
+      ]
+    },
+    "gmm_k6": {
+      "silhouette": [
+        0.0611,
+        0.0095
+      ],
+      "calinski_harabasz": [
+        84.249,
+        3.949
+      ],
+      "davies_bouldin": [
+        2.3397,
+        0.1016
+      ]
+    },
+    "gmm_k7": {
+      "silhouette": [
+        0.0524,
+        0.0016
+      ],
+      "calinski_harabasz": [
+        75.452,
+        0.4827
+      ],
+      "davies_bouldin": [
+        2.3042,
+        0.1227
+      ]
+    },
+    "gmm_k8": {
+      "silhouette": [
+        0.0579,
+        0.01
+      ],
+      "calinski_harabasz": [
+        72.1158,
+        5.456
+      ],
+      "davies_bouldin": [
+        2.2964,
+        0.1341
+      ]
+    },
+    "kmeans_k2": {
+      "silhouette": [
+        0.1565,
+        0.0002
+      ],
+      "calinski_harabasz": [
+        127.8005,
+        0.0009
+      ],
+      "davies_bouldin": [
+        2.4125,
+        0.0033
+      ]
+    },
+    "kmeans_k3": {
+      "silhouette": [
+        0.1179,
+        0.0002
+      ],
+      "calinski_harabasz": [
+        122.8667,
+        0.0102
+      ],
+      "davies_bouldin": [
+        2.4139,
+        0.0007
+      ]
+    },
+    "kmeans_k4": {
+      "silhouette": [
+        0.1289,
+        0.0007
+      ],
+      "calinski_harabasz": [
+        120.9985,
+        0.008
+      ],
+      "davies_bouldin": [
+        2.1321,
+        0.0076
+      ]
+    },
+    "kmeans_k5": {
+      "silhouette": [
+        0.1208,
+        0.0004
+      ],
+      "calinski_harabasz": [
+        112.1846,
+        0.0225
+      ],
+      "davies_bouldin": [
+        2.0217,
+        0.0031
+      ]
+    },
+    "kmeans_k6": {
+      "silhouette": [
+        0.1064,
+        0.0003
+      ],
+      "calinski_harabasz": [
+        104.1887,
+        0.0266
+      ],
+      "davies_bouldin": [
+        2.029,
+        0.0053
+      ]
+    },
+    "kmeans_k7": {
+      "silhouette": [
+        0.0946,
+        0.0007
+      ],
+      "calinski_harabasz": [
+        95.6024,
+        0.0667
+      ],
+      "davies_bouldin": [
+        1.942,
+        0.0046
+      ]
+    },
+    "kmeans_k8": {
+      "silhouette": [
+        0.1003,
+        0.0045
+      ],
+      "calinski_harabasz": [
+        88.476,
+        0.321
+      ],
+      "davies_bouldin": [
+        2.0244,
+        0.0287
+      ]
+    },
+    "ward_k2": {
+      "silhouette": [
+        0.1724,
+        0.0
+      ],
+      "calinski_harabasz": [
+        107.3287,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.1585,
+        0.0
+      ]
+    },
+    "ward_k3": {
+      "silhouette": [
+        0.1682,
+        0.0
+      ],
+      "calinski_harabasz": [
+        101.8238,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.0298,
+        0.0
+      ]
+    },
+    "ward_k4": {
+      "silhouette": [
+        0.0979,
+        0.0
+      ],
+      "calinski_harabasz": [
+        101.8094,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.3952,
+        0.0
+      ]
+    },
+    "ward_k5": {
+      "silhouette": [
+        0.1058,
+        0.0
+      ],
+      "calinski_harabasz": [
+        99.1916,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.1393,
+        0.0
+      ]
+    },
+    "ward_k6": {
+      "silhouette": [
+        0.0836,
+        0.0
+      ],
+      "calinski_harabasz": [
+        90.3653,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.1755,
+        0.0
+      ]
+    },
+    "ward_k7": {
+      "silhouette": [
+        0.0779,
+        0.0
+      ],
+      "calinski_harabasz": [
+        81.6543,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.1431,
+        0.0
+      ]
+    },
+    "ward_k8": {
+      "silhouette": [
+        0.0624,
+        0.0
+      ],
+      "calinski_harabasz": [
+        75.6165,
+        0.0
+      ],
+      "davies_bouldin": [
+        2.1609,
+        0.0
+      ]
+    }
+  },
+  "stability_ari": {
+    "kmeans_k2": [
+      0.5892544088581428,
+      0.38294273269152046
+    ],
+    "kmeans_k3": [
+      0.659410807982087,
+      0.23822488459253538
+    ],
+    "kmeans_k4": [
+      0.8617879331967588,
+      0.10113116695228744
+    ],
+    "kmeans_k5": [
+      0.7267791887535129,
+      0.22575810709425187
+    ],
+    "kmeans_k6": [
+      0.7964234415523617,
+      0.15487754410384563
+    ],
+    "kmeans_k7": [
+      0.7116521431489498,
+      0.09409332414043033
+    ],
+    "kmeans_k8": [
+      0.6754411577852547,
+      0.1005778297698871
+    ],
+    "ward_k2": [
+      0.8832023218087404,
+      0.22344364629355593
+    ],
+    "ward_k3": [
+      0.6402688394823396,
+      0.2016517153980735
+    ],
+    "ward_k4": [
+      0.5512919985495264,
+      0.09356908745289076
+    ],
+    "ward_k5": [
+      0.6173948479113999,
+      0.11585892583837244
+    ],
+    "ward_k6": [
+      0.503534927067226,
+      0.07097748952663649
+    ],
+    "ward_k7": [
+      0.5265471157133219,
+      0.07379027831133797
+    ],
+    "ward_k8": [
+      0.5238847391043374,
+      0.03392348436390477
+    ]
+  },
+  "chosen_k": 4,
+  "majority_vote_k": 2,
+  "kmeans_rank_table": {
+    "2": {
+      "silhouette": 1.0,
+      "calinski_harabasz": 1.0,
+      "davies_bouldin": 6.0,
+      "stability_ari": 7.0,
+      "rank_sum": 15.0
+    },
+    "3": {
+      "silhouette": 4.0,
+      "calinski_harabasz": 2.0,
+      "davies_bouldin": 7.0,
+      "stability_ari": 6.0,
+      "rank_sum": 19.0
+    },
+    "4": {
+      "silhouette": 2.0,
+      "calinski_harabasz": 3.0,
+      "davies_bouldin": 5.0,
+      "stability_ari": 1.0,
+      "rank_sum": 11.0
+    },
+    "5": {
+      "silhouette": 3.0,
+      "calinski_harabasz": 4.0,
+      "davies_bouldin": 2.0,
+      "stability_ari": 3.0,
+      "rank_sum": 12.0
+    },
+    "6": {
+      "silhouette": 5.0,
+      "calinski_harabasz": 5.0,
+      "davies_bouldin": 4.0,
+      "stability_ari": 2.0,
+      "rank_sum": 16.0
+    },
+    "7": {
+      "silhouette": 7.0,
+      "calinski_harabasz": 6.0,
+      "davies_bouldin": 1.0,
+      "stability_ari": 4.0,
+      "rank_sum": 18.0
+    },
+    "8": {
+      "silhouette": 6.0,
+      "calinski_harabasz": 7.0,
+      "davies_bouldin": 3.0,
+      "stability_ari": 5.0,
+      "rank_sum": 21.0
+    }
+  },
+  "vote_counts": {
+    "2": 5,
+    "7": 2,
+    "5": 1,
+    "8": 1,
+    "3": 1
+  },
+  "agreement_ari": {
+    "kmeans_vs_ward": 0.47637720722861887,
+    "kmeans_vs_gmm": 0.21450654095545266,
+    "ward_vs_gmm": 0.2859886067943788
+  },
+  "profiles": [
+    {
+      "segment": 0,
+      "size": 142,
+      "bad_rate": 0.303,
+      "female_share": 0.099,
+      "young_share": 0.042,
+      "median_age": 38.0,
+      "median_amount": 2482.0,
+      "median_duration": 15.0,
+      "top_status": "no checking account (39%)",
+      "top_credit_history": "existing credits paid back duly till now (45%)",
+      "top_purpose": "car (new) (35%)",
+      "top_savings": "... < 100 DM (61%)",
+      "top_employment_duration": "... >= 7 years (34%)",
+      "top_property": "real estate (33%)",
+      "top_housing": "own (70%)",
+      "top_job": "skilled employee/official (51%)",
+      "top_telephone": "no (65%)"
+    },
+    {
+      "segment": 1,
+      "size": 153,
+      "bad_rate": 0.497,
+      "female_share": 0.281,
+      "young_share": 0.131,
+      "median_age": 32.0,
+      "median_amount": 7685.0,
+      "median_duration": 36.0,
+      "top_status": "0 <= ... < 200 DM (42%)",
+      "top_credit_history": "existing credits paid back duly till now (41%)",
+      "top_purpose": "car (used) (23%)",
+      "top_savings": "... < 100 DM (55%)",
+      "top_employment_duration": "1 <= ... < 4 years (29%)",
+      "top_property": "car or other (39%)",
+      "top_housing": "own (63%)",
+      "top_job": "skilled employee/official (54%)",
+      "top_telephone": "yes (65%)"
+    },
+    {
+      "segment": 2,
+      "size": 249,
+      "bad_rate": 0.177,
+      "female_share": 0.253,
+      "young_share": 0.012,
+      "median_age": 46.0,
+      "median_amount": 1908.0,
+      "median_duration": 15.0,
+      "top_status": "no checking account (48%)",
+      "top_credit_history": "critical account/other credits existing (49%)",
+      "top_purpose": "radio/television (32%)",
+      "top_savings": "... < 100 DM (51%)",
+      "top_employment_duration": "... >= 7 years (53%)",
+      "top_property": "real estate (31%)",
+      "top_housing": "own (73%)",
+      "top_job": "skilled employee/official (63%)",
+      "top_telephone": "yes (52%)"
+    },
+    {
+      "segment": 3,
+      "size": 456,
+      "bad_rate": 0.3,
+      "female_share": 0.417,
+      "young_share": 0.263,
+      "median_age": 27.0,
+      "median_amount": 1937.0,
+      "median_duration": 15.0,
+      "top_status": "no checking account (36%)",
+      "top_credit_history": "existing credits paid back duly till now (68%)",
+      "top_purpose": "radio/television (32%)",
+      "top_savings": "... < 100 DM (67%)",
+      "top_employment_duration": "1 <= ... < 4 years (44%)",
+      "top_property": "car or other (38%)",
+      "top_housing": "own (73%)",
+      "top_job": "skilled employee/official (70%)",
+      "top_telephone": "no (73%)"
+    }
+  ],
+  "null_model": {
+    "k2": {
+      "real_silhouette": [
+        0.15650988468970523,
+        0.00014623129677171498
+      ],
+      "perm_null_silhouette": [
+        0.14541074659094397,
+        0.03558479043603364
+      ],
+      "gauss_null_silhouette": [
+        0.09919165692280793,
+        0.002772103952035851
+      ],
+      "real_stability_ari": [
+        0.5892544088581428,
+        0.38294273269152046
+      ],
+      "perm_null_stability_ari": [
+        0.5225282249869732,
+        0.40445591264189606
+      ],
+      "empirical_p_perm": 0.7142857142857143,
+      "empirical_p_gauss": 0.047619047619047616
+    },
+    "k4": {
+      "real_silhouette": [
+        0.1289129811224024,
+        0.0006371977042675444
+      ],
+      "perm_null_silhouette": [
+        0.09846407070220567,
+        0.006147974136403353
+      ],
+      "gauss_null_silhouette": [
+        0.0782028844849747,
+        0.0019569198965537836
+      ],
+      "real_stability_ari": [
+        0.8617879331967588,
+        0.10113116695228744
+      ],
+      "perm_null_stability_ari": [
+        0.4891305381714874,
+        0.05860523549782089
+      ],
+      "empirical_p_perm": 0.047619047619047616,
+      "empirical_p_gauss": 0.047619047619047616
+    }
+  }
+}

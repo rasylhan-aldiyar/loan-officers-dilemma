@@ -1,0 +1,15 @@
+[project]
+name = "loan-officers-dilemma"
+version = "1.0.0"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E402", "E731", "E702", "I001"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

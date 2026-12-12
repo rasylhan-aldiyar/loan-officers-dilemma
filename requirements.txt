@@ -1,0 +1,15 @@
+# Full research environment (all 5 stages). Python 3.13.
+-r requirements-api.txt
+matplotlib==3.11.2
+imbalanced-learn==0.14.2
+mlflow-skinny==3.18.1
+httpx==0.29.0
+pytest==9.1.1
+ruff==0.17.7
+nbformat
+nbclient
+nbconvert
+ipykernel
+# PyTorch for the VAE / GAN (CPU is enough). Faster install of the CPU-only wheel:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
