@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13", cache: pip}
-      - run: pip install -r requirements-api.txt pytest==9.1.1 httpx==0.29.0 mlflow-skinny==3.18.1
+      - run: pip install -r requirements-api.txt pytest==9.1.1 httpx==0.29.0 mlflow-skinny==3.18.1 matplotlib==3.11.2
       # retrain from raw data: the committed model must be reproducible
       - run: python scripts/train.py
       - run: git diff --stat models/registry.json
