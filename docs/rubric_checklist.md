@@ -23,9 +23,9 @@
 | 3 | mitigation + trade-off curve | ✅ reweighing + group thresholds | `figures/stage3_tradeoff.png` |
 | 3 | one-page Model Card | ✅ | `MODEL_CARD.md`, `report/model_card.pdf` |
 | 4 | FastAPI /predict /health + Pydantic | ✅ | `api/main.py`, `src/lod/schema.py` |
-| 4 | Dockerfile | ✅ written; **build verified only after CI/Codespaces run** | `Dockerfile` |
+| 4 | Dockerfile | ✅ built and smoke-tested in GitHub Actions (job `build`) | `Dockerfile` |
 | 4 | ≥ 5 pytest tests | ✅ 17 | `tests/` |
-| 4 | GitHub Actions lint/test/build | ✅ written; **green run to be confirmed after push** | `.github/workflows/ci.yml` |
+| 4 | GitHub Actions lint/test/build | ✅ green run on GitHub (lint → test → build) | `.github/workflows/ci.yml` |
 | 4 | MLflow | ✅ | `scripts/train.py`, `./mlruns` |
 | 4 | drift with PSI + KS | ✅ shock + concept-only | `figures/stage4_drift.png` |
 | 4 | rollback plan in README | ✅ | `README.md`, `docs/rollback_plan.md` |
@@ -34,6 +34,6 @@
 | all | seeds fixed, mean ± sd over ≥ 5 runs | ✅ | `src/lod/config.py` |
 | all | AI use disclosed | ✅ | README, report |
 
-**Still to be done by the author:** personal Git history with commits per stage; a green CI run on GitHub; a Docker
-build in Codespaces or CI; the 2-minute demo video; rehearsing the viva (`docs/defense_ru_en.md`).
+**Still to be done by the author:** own commits in the Git history (the first commits were pushed by Claude, marked
+`via Claude`); checking the Codespaces setup once; the 2-minute demo video; rehearsing the viva (`docs/defense_ru_en.md`).
 Optional bonus (+5): public deployment (for example Hugging Face Spaces).
