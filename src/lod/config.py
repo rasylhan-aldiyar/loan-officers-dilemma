@@ -22,4 +22,7 @@ PROTECTED_SOURCE = "personal_status_sex"
 FEATURES = NUMERIC + CATEGORICAL
 
 for p in (RESULTS, FIGURES, MODELS):
-    p.mkdir(parents=True, exist_ok=True)
+    try:
+        p.mkdir(parents=True, exist_ok=True)
+    except OSError:  # read-only or non-root container: the API only reads models/
+        pass
