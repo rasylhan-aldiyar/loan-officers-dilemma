@@ -1,0 +1,9 @@
+.git
+mlruns
+notebooks
+figures
+results
+report
+data
+tests
+**/__pycache__

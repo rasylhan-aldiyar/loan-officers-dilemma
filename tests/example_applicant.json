@@ -1,0 +1,21 @@
+{
+  "status": "no checking account",
+  "duration": 12,
+  "credit_history": "existing credits paid back duly till now",
+  "purpose": "radio/television",
+  "amount": 2000,
+  "savings": "... < 100 DM",
+  "employment_duration": "1 <= ... < 4 years",
+  "installment_rate": 2,
+  "other_debtors": "none",
+  "present_residence": 2,
+  "property": "car or other",
+  "age": 30,
+  "other_installment_plans": "none",
+  "housing": "own",
+  "number_credits": 1,
+  "job": "skilled employee/official",
+  "people_liable": 1,
+  "telephone": "no",
+  "foreign_worker": "yes"
+}

@@ -1,0 +1,177 @@
+{
+  "model_version": "v2",
+  "summary": "                        max_psi        n_psi_alert       n_ks_drift       score_psi           auc        approval_rate        bad_rate       \n                           mean    std        mean   std       mean   std      mean    std   mean    std          mean    std     mean    std\nscenario       severity                                                                                                                      \nconcept_only   0.00       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.762  0.010         0.711  0.016    0.297  0.016\n               0.25       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.711  0.014         0.711  0.016    0.359  0.017\n               0.50       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.681  0.013         0.711  0.016    0.423  0.017\n               0.75       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.655  0.015         0.711  0.016    0.483  0.016\n               1.00       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.638  0.015         0.711  0.016    0.543  0.019\neconomic_shock 0.00       0.102  0.015        0.00  0.00        0.7  0.47     0.082  0.022  0.762  0.010         0.711  0.016    0.297  0.016\n               0.25       0.161  0.026        0.00  0.00        2.0  0.00     0.134  0.027  0.728  0.017         0.678  0.017    0.338  0.017\n               0.50       0.273  0.028        0.80  0.41        2.0  0.00     0.197  0.027  0.699  0.013         0.637  0.016    0.386  0.014\n               0.75       0.342  0.027        1.75  0.55        2.0  0.00     0.298  0.039  0.679  0.010         0.599  0.016    0.441  0.014\n               1.00       0.449  0.042        3.55  0.51        2.0  0.00     0.415  0.051  0.655  0.013         0.560  0.016    0.502  0.014",
+  "detail_severity_1": [
+    {
+      "feature": "duration",
+      "type": "numeric",
+      "psi": 0.3454,
+      "ks_stat": 0.2742,
+      "ks_p": 0.0,
+      "ks_drift": true,
+      "psi_level": "alert"
+    },
+    {
+      "feature": "amount",
+      "type": "numeric",
+      "psi": 0.3908,
+      "ks_stat": 0.2495,
+      "ks_p": 0.0,
+      "ks_drift": true,
+      "psi_level": "alert"
+    },
+    {
+      "feature": "installment_rate",
+      "type": "numeric",
+      "psi": 0.0224,
+      "ks_stat": 0.0727,
+      "ks_p": 0.0172,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "present_residence",
+      "type": "numeric",
+      "psi": 0.0058,
+      "ks_stat": 0.02,
+      "ks_p": 0.9928,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "age",
+      "type": "numeric",
+      "psi": 0.0164,
+      "ks_stat": 0.0458,
+      "ks_p": 0.3011,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "number_credits",
+      "type": "numeric",
+      "psi": 0.0076,
+      "ks_stat": 0.0418,
+      "ks_p": 0.4098,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "people_liable",
+      "type": "numeric",
+      "psi": 0.0,
+      "ks_stat": 0.0527,
+      "ks_p": 0.1628,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "status",
+      "type": "categorical",
+      "psi": 0.2464,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "warn"
+    },
+    {
+      "feature": "credit_history",
+      "type": "categorical",
+      "psi": 0.0676,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "purpose",
+      "type": "categorical",
+      "psi": 0.0275,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "savings",
+      "type": "categorical",
+      "psi": 0.06,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "employment_duration",
+      "type": "categorical",
+      "psi": 0.3126,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "alert"
+    },
+    {
+      "feature": "other_debtors",
+      "type": "categorical",
+      "psi": 0.0262,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "property",
+      "type": "categorical",
+      "psi": 0.0246,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "other_installment_plans",
+      "type": "categorical",
+      "psi": 0.0186,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "housing",
+      "type": "categorical",
+      "psi": 0.0166,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "job",
+      "type": "categorical",
+      "psi": 0.0013,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "telephone",
+      "type": "categorical",
+      "psi": 0.0025,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    },
+    {
+      "feature": "foreign_worker",
+      "type": "categorical",
+      "psi": 0.0049,
+      "ks_stat": NaN,
+      "ks_p": NaN,
+      "ks_drift": false,
+      "psi_level": "ok"
+    }
+  ]
+}

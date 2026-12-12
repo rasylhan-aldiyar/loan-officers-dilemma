@@ -1,0 +1,43 @@
+{
+  "version": "v2",
+  "model": "LogisticRegression(C=1) on one-hot + standardised features",
+  "reweighing_strength": 2.0,
+  "threshold": 0.5,
+  "features": [
+    "duration",
+    "amount",
+    "installment_rate",
+    "present_residence",
+    "age",
+    "number_credits",
+    "people_liable",
+    "status",
+    "credit_history",
+    "purpose",
+    "savings",
+    "employment_duration",
+    "other_debtors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ],
+  "train_size": 800,
+  "test_size": 200,
+  "seed": 42,
+  "metrics": {
+    "test_auc": 0.7545238095238096,
+    "test_accuracy": 0.715,
+    "test_dp_diff_sex": 0.0023809523809523725,
+    "test_eo_diff_sex": 0.07500000000000007,
+    "test_dp_diff_age": 0.08388704318936868
+  },
+  "segments": {
+    "1": "Big-ticket long loans",
+    "2": "Settled seniors",
+    "0": "Family breadwinners",
+    "3": "Young starters"
+  }
+}
