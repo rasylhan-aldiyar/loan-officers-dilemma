@@ -1,0 +1,10 @@
+t,duration,amount,age,status,purpose,employment_duration,housing,P(good) by logreg
+0.0,17.0,1454.0,25.0,... < 0 DM,domestic appliances,1 <= ... < 4 years,own,0.7
+0.1,17.0,1748.0,26.0,... < 0 DM,car (new),1 <= ... < 4 years,own,0.6
+0.2,18.0,2095.0,28.0,... < 0 DM,car (new),unemployed,own,0.5
+0.4,18.0,2600.0,30.0,... < 0 DM,car (new),4 <= ... < 7 years,own,0.4
+0.5,18.0,3629.0,34.0,... < 0 DM,car (new),1 <= ... < 4 years,own,0.4
+0.6,17.0,4513.0,36.0,... < 0 DM,car (new),... >= 7 years,own,0.5
+0.8,17.0,5319.0,39.0,... < 0 DM,car (new),... >= 7 years,own,0.5
+0.9,17.0,5893.0,42.0,... < 0 DM,car (used),... >= 7 years,for free,0.8
+1.0,18.0,6309.0,45.0,... < 0 DM,car (used),... >= 7 years,for free,0.8
